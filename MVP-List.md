@@ -7,21 +7,21 @@ Cloundsoud, a Soundcloud clone, is a media application that allows users to publ
 * Users can't use certain features without logging in (creating tracks, likes, and comments).
 
 3. Tracks & Progress Bar (05/09/2021, 3 days)
-Logged-in users can upload tracks.
-A progress bar can be viewed while a track plays.
-Users can view their own tracks, and other users' tracks.
-Users can edit their own tracks.
+* Logged-in users can upload tracks.
+* A progress bar can be viewed while a track plays.
+* Users can view their own tracks, and other users' tracks.
+* Users can edit their own tracks.
 
 4. Likes/Comments (05/12/2021, 2 days)
-Logged in users can like tracks and comment on tracks
-A count is displayed for each like.
-Comments are displayed.
+* Logged in users can like tracks and comment on tracks
+* A count is displayed for each like.
+* Comments are displayed.
 
 5. User Dashboard and Profile Pages (05/14/2021, 3 days)
-Users have a private dashboard of other user's tracks.
-Users have a public profile containing their own tracks, likes, and comments.
+* Users have a private dashboard of other user's tracks.
+* Users have a public profile containing their own tracks, likes, and comments.
 
 6. Search Users (05/17/2021, 1 day)
-Users can search for other users via search bar to see that user's profile.
+* Users can search for other users via search bar to see that user's profile.
 
 7. Production README (05/18/2021, 0.5 days)
