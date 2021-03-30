@@ -10,7 +10,7 @@ Cloundsoud, a Soundcloud clone, is a media application that allows users to publ
 * Logged-in users can upload tracks.
 * A progress bar can be viewed while a track plays.
 * Users can view their own tracks, and other users' tracks.
-* Users can edit their own tracks.
+* Users can edit their own tracks (not the file itself, but the title/description)
 
 4. Likes/Comments (05/12/2021, 2 days)
 * Logged in users can like tracks and comment on tracks
