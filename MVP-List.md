@@ -3,8 +3,8 @@ Cloundsoud, a Soundcloud clone, is a media application that allows users to publ
 1. Hosting on Heroku (05/06/2021)
 
 2. New account creation and login (05/07/2021, 2 days)
-Users can sign up, sign in, log out.
-Users can't use certain features without logging in (creating tracks, likes, and comments).
+* Users can sign up, sign in, log out.
+* Users can't use certain features without logging in (creating tracks, likes, and comments).
 
 3. Tracks & Progress Bar (05/09/2021, 3 days)
 Logged-in users can upload tracks.
