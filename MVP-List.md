@@ -27,7 +27,7 @@ Cloundsoud, a Soundcloud clone, is a media application that allows users to publ
 
 7. Production README (04/18/2021, 0.5 days)
 
-8. Bonus Features (2 days)
+8. Bonus Features (04/18/2021 2 days)
 * Playlists
 * Waveforms
 * Comments can apply to a specific time on a track, and will display when the progress bar reaches that part of the waveform
