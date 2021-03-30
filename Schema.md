@@ -39,3 +39,6 @@
 | updated_at  	| datetime 	| not null                       	|
 
 
+* `user_id` references `users`
+* `track_id` references `tracks`
+* index on `[:track_id, :user_id], unique: true`
