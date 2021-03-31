@@ -19,12 +19,12 @@
     tracks: {
       9: {
         id: 9,
-        title: "Orbital"
+        title: "Orbital",
         artist_id: 1,
       },
       20: {
         id: 20,
-        title: "Eyes In The Back Of My Head",   ``
+        title: "Eyes In The Back Of My Head",   
         artist_id: 2,
       },
       39: {
