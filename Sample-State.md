@@ -1,4 +1,4 @@
-``{
+{
   entities: {
     users: {
       1: {
@@ -68,4 +68,4 @@
     trackForm: ["Track must be in the correct file format and size"],
   },
   session: { currentUserId: 1 }
-}``
+}
