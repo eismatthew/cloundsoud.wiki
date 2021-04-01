@@ -6,6 +6,12 @@
   * `Track Index`
     * `TrackIndexItem`
     * `UserIndexItem`
+* `/you/library`
+  * `Like Index`
+    * `TrackIndexItem`
+* `you/likes`
+  * `Track Index`
+    * `TrackIndexItem`
 * `/:userId`
   * `ProfileComponent`
   * `TrackIndex`
