@@ -5,4 +5,4 @@ Welcome to the cloundsoud wiki
 * [MVP List](https://github.com/eismatthew/cloundsoud/wiki/MVP-List)
 * [Schema](https://github.com/eismatthew/cloundsoud/wiki/Schema)
 * [Sample State](https://github.com/eismatthew/cloundsoud/wiki/Sample-State)
-* [Frontend Routes and Components]()
+* [Frontend Routes and Components](https://github.com/eismatthew/cloundsoud/wiki/Frontend-Routes)
