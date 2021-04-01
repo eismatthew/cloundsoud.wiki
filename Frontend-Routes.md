@@ -2,7 +2,7 @@
 
 * `/`
   * `Splash`
-* `/stream
+* `/stream`
   * `Track Index`
     * `TrackIndexItem`
     * `UserIndexItem`
