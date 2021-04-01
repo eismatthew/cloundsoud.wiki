@@ -7,7 +7,7 @@
     * `TrackIndexItem`
     * `UserIndexItem`
 * `/you/library`
-  * `Like Index`
+  * `Liked Track Index`
     * `TrackIndexItem`
 * `you/likes`
   * `Track Index`
@@ -18,5 +18,8 @@
       * `TrackIndexItem`
 * `/:userId/:trackId`
   * `TrackShow`
+* `/:userId/likes`
+  * `Liked Track Index`
+    * `TrackIndexItem`
 * `/upload`
    * `TrackForm`
