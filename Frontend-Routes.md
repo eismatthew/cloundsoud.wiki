@@ -5,6 +5,7 @@
 * `/discover`
   * `Track Index`
     * `TrackIndexItem`
+    * `UserIndexItem`
 * `/:userId`
   * `ProfileComponent`
   * `TrackIndex`
