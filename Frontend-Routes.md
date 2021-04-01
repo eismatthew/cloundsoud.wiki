@@ -9,7 +9,7 @@
 * `/you/library`
   * `Liked Track Index`
     * `TrackIndexItem`
-* `you/likes`
+* `/you/likes`
   * `Track Index`
     * `TrackIndexItem`
 * `/:userId`
