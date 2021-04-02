@@ -7,7 +7,6 @@
 ### `users`
 * `GET /api/users` - returns the user information of displayed tracks, likes, and for the User Search feature
 * `POST /api/users` - sign up
-* `POST /api/users/likes` - returns an index of another user's likes
 
 
 ### `session`
