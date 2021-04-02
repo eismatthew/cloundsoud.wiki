@@ -32,3 +32,6 @@ Cloundsoud, a Soundcloud clone, is a media application that allows users to publ
 * Waveforms
 * Comments can apply to a specific time on a track, and will display when the progress bar reaches that part of the waveform
 * Popular tracks (part of the User's view of their own profile page)
+* Spotlight
+* Share Button
+
