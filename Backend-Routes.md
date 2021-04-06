@@ -18,7 +18,7 @@
 * `GET /api/tracks` - returns relevant tracks (filtered by data / params) 
 * `GET /api/tracks/:id` - returns a track 
 * `POST /api/tracks` - creates a track 
-* `PATCH /api/tracks/:id` - edit a track
+* `PATCH /api/tracks/:id` - update track info
 * `DELETE /api/tracks/:id` - remove a track
 
 ### `likes`
@@ -26,5 +26,5 @@
 * `DELETE /api/likes/:id` - unlike a track
 
 ### `comments`
-* `POST /api/comments` - create a comment
-* `DELETE /api/comments/:id` - remove a comment
+* `POST /api/tracks/:id/comments` - create a comment
+* `DELETE /api/tracks/:id/:commentId` - remove a comment
